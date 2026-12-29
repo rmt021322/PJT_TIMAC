@@ -16,4 +16,4 @@
 
 절전 상태에서 복귀 시 응원 메시지를 제공합니다.
 
-실제 사용 시 `config.py`의 `TEST_MODE`를 `False`로 변경하세요.</WritingBlock
+실제 사용 시 `config.py`의 `TEST_MODE`를 `False`로 변경하세요.
